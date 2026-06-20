@@ -1,0 +1,11 @@
+Sc.,Contrast,Acc. A,Acc. B,Acc. diff. [95% CI],p (perm.),p (exact)
+3,OpenAI vs spaCy,0.917,0.867,"0.050 [-0.017, 0.117]",0.378,0.375
+3,OpenAI vs StyleDistance,0.917,0.883,"0.033 [-0.067, 0.133]",0.755,0.754
+3,OpenAI vs Cosine Delta,0.917,0.833,"0.083 [-0.017, 0.200]",0.227,0.227
+3,spaCy vs StyleDistance,0.867,0.883,"-0.017 [-0.133, 0.100]",1.000,1.000
+3,spaCy vs Cosine Delta,0.867,0.833,"0.033 [-0.083, 0.150]",0.791,0.791
+3,StyleDistance vs Cosine Delta,0.883,0.833,"0.050 [-0.067, 0.183]",0.608,0.607
+5,OpenAI vs chance,0.000,0.333,-0.333,2.72e-11,2.72e-11
+5,spaCy vs chance,0.000,0.333,-0.333,2.72e-11,2.72e-11
+5,StyleDistance vs chance,0.000,0.333,-0.333,2.72e-11,2.72e-11
+5,Cosine Delta vs chance,0.000,0.333,-0.333,2.72e-11,2.72e-11

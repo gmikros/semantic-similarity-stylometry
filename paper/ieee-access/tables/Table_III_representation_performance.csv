@@ -1,0 +1,21 @@
+Scenario,Representation,1NN-LOO,ARI (k=3),Silhouette
+1,Cosine Delta,1.000,1.000,0.675
+1,OpenAI,1.000,1.000,0.918
+1,spaCy,1.000,1.000,0.934
+1,StyleDistance,1.000,1.000,0.963
+2,Cosine Delta,1.000,1.000,0.656
+2,OpenAI,1.000,1.000,0.886
+2,spaCy,1.000,1.000,0.890
+2,StyleDistance,0.983,0.001,0.404
+3,Cosine Delta,0.833,0.517,0.127
+3,OpenAI,0.917,0.550,0.389
+3,spaCy,0.867,0.405,0.308
+3,StyleDistance,0.883,0.532,0.285
+4,Cosine Delta,1.000,1.000,1.000
+4,OpenAI,1.000,1.000,1.000
+4,spaCy,1.000,1.000,1.000
+4,StyleDistance,1.000,1.000,1.000
+5,Cosine Delta,0.000,-0.035,0.101
+5,OpenAI,0.000,-0.027,0.022
+5,spaCy,0.000,-0.033,-0.025
+5,StyleDistance,0.000,-0.007,-0.049

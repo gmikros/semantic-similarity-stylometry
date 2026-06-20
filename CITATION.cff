@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite both the manuscript and this repository."
+title: "Robustness Analysis of Text Representation Methods for Authorship Attribution Under Controlled Topic Confounding: Reproducibility Package"
+abstract: >-
+  Controlled artificial corpora, analysis code, validation records, and publication
+  artifacts comparing Cosine Delta, OpenAI embeddings, spaCy embeddings, and
+  StyleDistance for authorship attribution under increasing topic confounding.
+type: software
+version: 2.0.0
+date-released: 2026-06-20
+repository-code: "https://github.com/gmikros/semantic-similarity-stylometry"
+authors:
+  - family-names: Mikros
+    given-names: George
+    orcid: "https://orcid.org/0000-0002-4093-5973"
+    affiliation: "Hamad Bin Khalifa University"
+  - family-names: Čech
+    given-names: Radek
+    orcid: "https://orcid.org/0000-0002-4412-4588"
+    affiliation: "Masaryk University"
+  - family-names: Mutlová
+    given-names: Petra
+    orcid: "https://orcid.org/0000-0002-5806-7385"
+    affiliation: "Masaryk University"
+  - family-names: Mačutek
+    given-names: Ján
+    orcid: "https://orcid.org/0000-0003-1712-4395"
+    affiliation: "Slovak Academy of Sciences"
+keywords:
+  - authorship attribution
+  - stylometry
+  - Cosine Delta
+  - neural embeddings
+  - StyleDistance
+  - topic confounding
+  - robustness evaluation
+  - controlled benchmark
+  - natural language processing
+  - reproducible research
+license: MIT
+preferred-citation:
+  type: article
+  title: "Robustness Analysis of Text Representation Methods for Authorship Attribution Under Controlled Topic Confounding"
+  authors:
+    - family-names: Mikros
+      given-names: George
+      orcid: "https://orcid.org/0000-0002-4093-5973"
+    - family-names: Čech
+      given-names: Radek
+      orcid: "https://orcid.org/0000-0002-4412-4588"
+    - family-names: Mutlová
+      given-names: Petra
+      orcid: "https://orcid.org/0000-0002-5806-7385"
+    - family-names: Mačutek
+      given-names: Ján
+      orcid: "https://orcid.org/0000-0003-1712-4395"
+  journal: "IEEE Access"
+  year: 2026
+  notes: "Manuscript prepared for submission."

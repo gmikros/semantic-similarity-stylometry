@@ -1,0 +1,67 @@
+[
+  {
+    "scenario": "1",
+    "n_documents": 60,
+    "dimensions": 768,
+    "unique_source_texts": 60,
+    "max_duplicate_text_distance": 0.0,
+    "distance_min": 0.0,
+    "distance_max": 0.016948986597336457,
+    "symmetric": true,
+    "diagonal_zero": true,
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "scenario": "2",
+    "n_documents": 60,
+    "dimensions": 768,
+    "unique_source_texts": 60,
+    "max_duplicate_text_distance": 0.0,
+    "distance_min": 0.0,
+    "distance_max": 0.0468754692083011,
+    "symmetric": true,
+    "diagonal_zero": true,
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "scenario": "3",
+    "n_documents": 60,
+    "dimensions": 768,
+    "unique_source_texts": 59,
+    "max_duplicate_text_distance": 4.440892098500626e-16,
+    "distance_min": 0.0,
+    "distance_max": 0.0019899966771830258,
+    "symmetric": true,
+    "diagonal_zero": true,
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "scenario": "4",
+    "n_documents": 60,
+    "dimensions": 768,
+    "unique_source_texts": 3,
+    "max_duplicate_text_distance": 1.0325074129013956e-14,
+    "distance_min": 0.0,
+    "distance_max": 0.00439548342211582,
+    "symmetric": true,
+    "diagonal_zero": true,
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "scenario": "5",
+    "n_documents": 60,
+    "dimensions": 768,
+    "unique_source_texts": 60,
+    "max_duplicate_text_distance": 0.0,
+    "distance_min": 0.0,
+    "distance_max": 0.04838475769465467,
+    "symmetric": true,
+    "diagonal_zero": true,
+    "status": "PASS",
+    "issues": []
+  }
+]
