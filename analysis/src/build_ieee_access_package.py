@@ -297,7 +297,7 @@ def build_mantel_figure(correlations: pd.DataFrame) -> None:
     add_header(
         fig,
         "Agreement among representation distance spaces",
-        "Pearson correlation over lower-triangle distances, with significance assessed by 5,000 joint row-column permutations. Lower values indicate more complementary geometry.",
+        "Pearson correlation over lower-triangle distances, with significance assessed by 5,000 joint row-column permutations. Lower values indicate greater disagreement between distance matrices.",
     )
     cmap = sns.blend_palette(
         [TOKENS["panel"], "#EAF1FE", "#CEDFFE", "#A3BEFA", "#5477C4", "#2E4780"],

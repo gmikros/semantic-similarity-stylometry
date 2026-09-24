@@ -18,3 +18,11 @@ Thumbs.db
 # Scratch
 tmp_*.py
 tmp/
+
+# Restricted Latin inputs and local reruns must never enter an archival deposit.
+latin/private/
+latin/rerun*/
+latin/analysis/output/
+latin/**/corpus_full_reference/
+latin/**/corpus_exclude_de_sacramento/
+private_review/

@@ -1,0 +1,29 @@
+manuscript_location,archived_artifact,source_or_builder,check_status,qualification
+Table I,paper/ieee-access/tables/Table_I_corpus_design.csv,analysis/src/build_core_results.py,DISCREPANCY,Scenario 3 stored table and corpus have 59 unique texts; supplied manuscript has 60
+Table II,paper/ieee-access/tables/Table_II_delta_separation.csv,analysis/src/build_extended_results.py,Stored values checked,Formatting and role text differ but numerical values agree
+Table III and abstract,paper/ieee-access/tables/Table_III_representation_performance.csv,analysis/src/build_ieee_access_package.py,Stored values checked,1NN and ARI values agree; analysis not rerun
+Table IV,paper/ieee-access/tables/Table_IV_inferential_statistics.csv,analysis/src/build_core_results.py,Stored values checked,Scenario 5 p columns repeat one binomial test; no paired CI; notation differs only
+Table V,paper/ieee-access/tables/Table_V_matrix_correlations.csv,analysis/src/build_extended_results.py,Stored values checked,Raw unadjusted significance labels; permutation tests not rerun
+Figure 1,paper/ieee-access/figures/Fig1_ieee_benchmark_workflow.png,Conceptual workflow,Stored asset included,Drawing function exists only in excluded manuscript builder; no document regeneration
+Figure 2,paper/ieee-access/figures/Fig1_design_separation.png,analysis/results/extended/tables/table2_delta_separation.csv,Stored asset included,Vector PDF included; exact final-style rendering script not located
+Figure 3,paper/ieee-access/figures/Fig2_performance_heatmaps.png,analysis/src/build_ieee_access_package.py,Stored asset included,Table III provides the underlying numbers; vector PDF included
+Figure 4,paper/ieee-access/figures/Fig3_within_between_distributions.png,analysis/src/build_ieee_access_package.py,Stored asset included,Builder derives pairwise profiles from cached matrices/vectors; vector PDF included
+Figure 5,paper/ieee-access/figures/Fig5_pairtype_decomposition.png,analysis/results/extended/tables/table4_pair_type_decomposition_delta.csv,Stored asset included,Vector PDF included; exact final-style rendering script not located
+Figure 6 and Section IV-E,analysis/results/extended/tables/table_knn_curves.csv,analysis/src/build_extended_results.py,Stored values checked,Delta k5/k7=.95/1.00; OpenAI=.42/.48; spaCy=.15/.28; StyleDistance=.10/.12 after rounding
+Figure 6,paper/ieee-access/figures/Fig4_knn_recovery.png,analysis/src/build_ieee_access_package.py,Stored asset included,Vector PDF included
+Figure 7,paper/ieee-access/figures/Fig6_mantel_agreement.png,analysis/src/build_ieee_access_package.py,Corrected existing asset copied,Embedded manuscript already says greater disagreement; corrected vector PDF included
+Figure 8 and Section IV-G,paper/ieee-access/figures/Fig8_latin_dendrograms.png,latin/analysis/run_latin_sensitivity.R,Stored values checked,Primary 1000/2000 MFW Ward.D comparison; vector PDF included
+Section III-G sample counts,latin/metadata/input_manifest.csv,tools/audit_latin_sampling.py,Read-only counts and hashes verified,65 references plus 2 questioned; 4 De sacramento and 7 Responsiones samples retained
+De sacramento sampling,latin/metadata/sampling_audit.json,tools/audit_latin_sampling.py,Read-only prefix check verified,Four 1000-word segments equal complete-text prefix; 48-word tail omitted; no text released
+Section IV-G branch shift,latin/derived/questioned_cluster_attachment.csv,latin/analysis/run_latin_sensitivity.R,Stored values checked,Primary 1000 MFW attaches to 7 Hus Responsiones; 2000 to 14 Nicholas samples; not an NN assignment
+Section IV-G matrix agreement,latin/derived/matrix_agreement.csv,latin/analysis/run_latin_sensitivity.R,Stored values checked,Primary 1000 vs 2000 Pearson .940 and Spearman .895
+Section IV-G separation,latin/derived/reference_geometry.csv,latin/analysis/run_latin_sensitivity.R,Stored values checked,Primary separation ratios 1.058 and 1.044; synthetic Scenario 5 comparison 1.12
+Exploratory reference composition,latin/derived/paper_sensitivity_table.csv,latin/analysis/run_latin_sensitivity.R,Stored output included,exclude_de_sacramento removes one securely Hus work; not an attribution-sensitivity analysis
+Latin local neighborhoods,latin/derived/questioned_neighbours.csv,latin/analysis/run_latin_sensitivity.R,Stored output included,Do not conflate nearest author with dendrogram external attachment
+Latin author distances,latin/derived/questioned_author_distances.csv,latin/analysis/run_latin_sensitivity.R,Stored output included,Distances conditional on the supplied reference set
+Latin neighborhood turnover,latin/derived/questioned_neighbourhood_turnover.csv,latin/analysis/run_latin_sensitivity.R,Stored output included,Exploratory top-five neighborhood turnover
+Latin full distance evidence,latin/derived/distance_full_reference_1000mfw.csv,latin/analysis/run_latin_sensitivity.R,Stored matrices included,Eight full/exclusion matrices over four MFW settings; raw texts required to regenerate
+StyleDistance model and tokens,analysis/output/styledistance_provenance.json,analysis/src/embed_styledistance.py,Historical record included,Pinned revision and 173-469 tokens; no model inference rerun
+StyleDistance validation,analysis/output/styledistance_validation.json,analysis/src/validate_styledistance_extension.py,Historical record included,Shape alignment finiteness and duplicate checks
+StyleDistance batch stability,analysis/output/styledistance_batch_size_metrics.csv,analysis/src/check_styledistance_reproducibility.py,Historical record included,Batch sizes 1/16/32; no new test execution
+Data availability comment,CITATION.cff,Author-controlled release workflow,OPEN,Version DOI must be assigned after explicit authorization; no placeholder DOI invented

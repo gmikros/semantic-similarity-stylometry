@@ -1,0 +1,89 @@
+{
+  "preparation_date": "2026-09-24",
+  "original_script_sha256": "ce7f9bc1af7b6ceadd1f05b7d710b2459ab70cd18da57eb0f04a4691b1939028",
+  "portable_script_sha256": "a45f4d050ef042786ed01c5ca75923509b8016669474b72cc1df12f457380957",
+  "computation_section_identical": true,
+  "analyses_rerun": false,
+  "outputs": [
+    {
+      "path": "latin/derived/distance_exclude_de_sacramento_1000mfw.csv",
+      "sha256": "67ad28c9f333d0cdee95876c273828a024a14ac9da3cefcfa10e99831eb9a096",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/distance_exclude_de_sacramento_1500mfw.csv",
+      "sha256": "70be6106032eb000b30e89dfa24b4209faa687c483b6909daabae9a9d025d95c",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/distance_exclude_de_sacramento_2000mfw.csv",
+      "sha256": "c20417646776c0c4beee36e2746487c5c8ea0878859fd40d2da7516edc9adaa2",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/distance_exclude_de_sacramento_500mfw.csv",
+      "sha256": "33a701c28c819cdb2fd398546ba5e8badc2f2f953a73c0012f986c4f47c60261",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/distance_full_reference_1000mfw.csv",
+      "sha256": "7e7bda4ab7bffb257f102a633ab2f92a1cd70fe54b57f440a3d3ad1c3b2df347",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/distance_full_reference_1500mfw.csv",
+      "sha256": "60deed66e13d86d2575123053ead26c8ff82c4bc84352e73c9af5afc12db724e",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/distance_full_reference_2000mfw.csv",
+      "sha256": "763a3898d4751962fab43a0e708230d162d9d382e0b27ecf0387806576d9b66e",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/distance_full_reference_500mfw.csv",
+      "sha256": "4a02744d16a729f6ce26de8531b94aa635e9d499a128f0969c3af42e060a5455",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/matrix_agreement.csv",
+      "sha256": "eac2ff17594ce5e21ebcbca07adabb89d383a0b972412bc16f29a6f4c47ecd9c",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/paper_sensitivity_table.csv",
+      "sha256": "0a0c499096e80949f9d3506c5b909254434dd5397f7a8dcdbed9b0a9a49e477f",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/questioned_author_distances.csv",
+      "sha256": "0672534d6b75af5d6bf7f06e50653078110d68486368be6301613f2088003563",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/questioned_cluster_attachment.csv",
+      "sha256": "d72924a6d379c1b44ed6d6a0266a4c18df11f7ffdd5a8c9b693a75c1fecbb812",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/questioned_neighbourhood_turnover.csv",
+      "sha256": "24743c69d1c3051d54dc9306a19633c0b01c8d4e8c06f9b03968b726991c2b50",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/questioned_neighbours.csv",
+      "sha256": "4552b6c5d43e773c6684df11eb344ee8ae98bfbbe174384bd556687e5a810137",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/reference_geometry.csv",
+      "sha256": "17bb392c86c3717beb877b80cf223128a4957da1466f2c4e12458fb8573c49b6",
+      "status": "copied byte-for-byte; not rerun"
+    },
+    {
+      "path": "latin/derived/sessionInfo.txt",
+      "sha256": "f1730ec49f949e8a4068299686059a0237cb33dea0f7dbf57899912464086cf0",
+      "status": "copied byte-for-byte; not rerun"
+    }
+  ]
+}

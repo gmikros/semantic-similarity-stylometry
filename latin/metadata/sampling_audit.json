@@ -1,0 +1,23 @@
+{
+  "sample_files": 67,
+  "expected_files": 67,
+  "inputs_match": true,
+  "errors": [],
+  "de_sacramento": {
+    "complete_sha256": "e24c8dcece971d3e56f7d3742090bb43c1c5d451b7a8d9518049081551b539eb",
+    "complete_words": 4048,
+    "segment_words": [
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "retained_words": 4000,
+    "remainder_words": 48,
+    "consecutive_prefix_match": true
+  },
+  "passed": true,
+  "clarification_sample_copies_byte_identical": true,
+  "audit_date": "2026-09-24",
+  "interpretation": "Observed consecutive 1000-word chunks; last 48 words omitted. Original sampling code and general rule for other works not established."
+}

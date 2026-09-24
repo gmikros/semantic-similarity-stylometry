@@ -1,8 +1,16 @@
 Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 The controlled artificial corpora in `Corpus/`, the reference and generated data tables
-in `Data/` and `analysis/output/`, and the generated figures and tables are licensed
+in `Data/` and `analysis/output/`, the derived outputs and metadata in `latin/derived/`
+and `latin/metadata/`, research documentation, and the generated figures and tables are licensed
 under the Creative Commons Attribution 4.0 International License.
+
+This license does not cover excluded medieval Latin source texts, modern editions or
+transcriptions, third-party training corpora, downloaded model weights, the manuscript,
+author portraits or journal template material. Their rights are not transferred here.
+Software and scripts remain under the separate MIT License. These are path-specific
+licenses, not a choice of license for every file. Author authorization for the code,
+data, figures and Latin-derived outputs was confirmed on 2026-09-24.
 
 You are free to:
 

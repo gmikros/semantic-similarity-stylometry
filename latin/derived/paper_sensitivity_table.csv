@@ -1,0 +1,17 @@
+"variant","mfw","questioned_sample","nearest_author","nearest_sample","hus_mean_distance","nicholas_mean_distance","hus_closer_margin"
+"full_reference",500,"Ortographia_bez_prikladu_upr_01","Andrew of Brod","Andrew_Brod_Tractatus_05",1.01123875470633,1.03939740417981,0.0281586494734771
+"full_reference",500,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden","Nicholas_Apologia_06",1.01245704856483,1.0342127090088,0.0217556604439721
+"full_reference",1000,"Ortographia_bez_prikladu_upr_01","Andrew of Brod","Andrew_Brod_Tractatus_05",1.0138412661888,1.03520576755729,0.0213645013684844
+"full_reference",1000,"Ortographia_bez_prikladu_upr_02","Andrew of Brod","Andrew_Brod_Tractatus_04",1.01855312099593,1.03349779774498,0.0149446767490458
+"full_reference",1500,"Ortographia_bez_prikladu_upr_01","Andrew of Brod","Andrew_Brod_Tractatus_05",1.01738518482749,1.03063833343909,0.0132531486115961
+"full_reference",1500,"Ortographia_bez_prikladu_upr_02","Andrew of Brod","Andrew_Brod_Tractatus_04",1.02056827629763,1.02944963564049,0.00888135934285539
+"full_reference",2000,"Ortographia_bez_prikladu_upr_01","Andrew of Brod","Andrew_Brod_Tractatus_05",1.01632006926595,1.02898618344126,0.0126661141753082
+"full_reference",2000,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden","Nicholas_Nisi_manducaveritis_08",1.0189197298794,1.02610137407712,0.0071816441977266
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_01","Andrew of Brod","Andrew_Brod_Tractatus_05",1.00131155435562,1.04320504136276,0.0418934870071417
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden","Nicholas_Apologia_06",0.997785956474239,1.03892259588318,0.0411366394089455
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_01","Andrew of Brod","Andrew_Brod_Tractatus_05",1.00616728420407,1.03832490732749,0.0321576231234142
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_02","Andrew of Brod","Andrew_Brod_Tractatus_04",1.01544324317032,1.03604512137617,0.0206018782058521
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_01","Andrew of Brod","Andrew_Brod_Tractatus_05",1.008326546506,1.03317685121251,0.0248503047065167
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_02","Andrew of Brod","Andrew_Brod_Tractatus_04",1.01789897005537,1.03135327100424,0.013454300948867
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_01","Andrew of Brod","Andrew_Brod_Tractatus_05",1.00971696949482,1.0305459993046,0.0208290298097842
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden","Nicholas_Apologia_06",1.01719133005172,1.0277182121745,0.0105268821227833

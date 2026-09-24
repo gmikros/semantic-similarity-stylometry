@@ -31,7 +31,8 @@ classes, with 20 documents per virtual author.
 
 ## Installation
 
-Python 3.12 was used for the published run.
+Python 3.12 was used for the stored benchmark run. These are not results from a
+published journal article. The environment is only partially pinned.
 
 ```bash
 python -m venv .venv
@@ -79,7 +80,7 @@ python analysis/src/validate_styledistance_extension.py
 python analysis/src/check_styledistance_reproducibility.py
 ```
 
-The published run used:
+The stored StyleDistance run used:
 
 - model: `StyleDistance/styledistance`
 - revision: `b7df5f0b0480773c097ba3121d83ca32b71015ca`
@@ -132,6 +133,11 @@ silhouette, are in `results/extended/tables/table3_paper_style.csv`.
 
 ## Validation status
 
+The following statements describe the shipped June validation records, not a new
+rerun performed for this archival candidate. Start with `python tools/verify_archive.py`
+for a read-only integrity check. The builders above rerun statistical procedures and
+overwrite outputs. They do not update the independently edited Word manuscript.
+
 - All five StyleDistance embedding tables contain 60 aligned documents and 768 finite
   features per document.
 - Distance matrices are symmetric with zero diagonals.
@@ -143,3 +149,11 @@ silhouette, are in `results/extended/tables/table3_paper_style.csv`.
 See `output/styledistance_validation.json`,
 `output/styledistance_batch_size_metrics.csv`, and
 `output/styledistance_batch_size_distance_checks.csv`.
+
+## Latin external check
+
+See `../latin/README.md`. Its primary reference set retains four securely attributed
+De sacramento segments and seven Responsiones ad Páleč segments. These are samples,
+not independent works. The historical pipeline uses Ward.D linkage and Würzburg Delta,
+the same cosine form of Delta used in the synthetic comparison, where linkage is
+average. The Latin input texts are not distributed.

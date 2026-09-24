@@ -1,0 +1,5 @@
+"variant","questioned_sample","top5_overlap_count","top5_jaccard","distance_rank_spearman"
+"full_reference","Ortographia_bez_prikladu_upr_01",4,0.666666666666667,0.922508741258741
+"full_reference","Ortographia_bez_prikladu_upr_02",3,0.428571428571429,0.834265734265734
+"exclude_de_sacramento","Ortographia_bez_prikladu_upr_01",4,0.666666666666667,0.909148598625066
+"exclude_de_sacramento","Ortographia_bez_prikladu_upr_02",2,0.25,0.848492860920148

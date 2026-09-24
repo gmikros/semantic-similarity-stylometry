@@ -1,0 +1,81 @@
+"variant","mfw","questioned_sample","reference_author","n_reference_samples","mean_distance","median_distance","minimum_distance"
+"full_reference",500,"Ortographia_bez_prikladu_upr_01","Andrew of Brod",9,0.985122789090195,0.987891203831511,0.913439209499191
+"full_reference",500,"Ortographia_bez_prikladu_upr_01","Jacobellus of Mies",4,1.02356489921014,1.01891962384653,1.00963179707807
+"full_reference",500,"Ortographia_bez_prikladu_upr_01","Jan Hus",11,1.01123875470633,1.00988698730032,0.969460549140122
+"full_reference",500,"Ortographia_bez_prikladu_upr_01","Nicholas of Dresden",35,1.03939740417981,1.04284429930381,0.946759896049257
+"full_reference",500,"Ortographia_bez_prikladu_upr_01","Peter of Pulkau",6,1.0407591066619,1.04828797189349,1.00659626368649
+"full_reference",500,"Ortographia_bez_prikladu_upr_02","Andrew of Brod",9,1.00002464776714,0.998548721432669,0.929154201393488
+"full_reference",500,"Ortographia_bez_prikladu_upr_02","Jacobellus of Mies",4,1.02000647561137,1.01015240098617,0.995433283118606
+"full_reference",500,"Ortographia_bez_prikladu_upr_02","Jan Hus",11,1.01245704856483,1.00505286382201,0.947832930208467
+"full_reference",500,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden",35,1.0342127090088,1.03576266855117,0.907254433997414
+"full_reference",500,"Ortographia_bez_prikladu_upr_02","Peter of Pulkau",6,1.03756146012194,1.04343780694478,0.976029305729669
+"full_reference",1000,"Ortographia_bez_prikladu_upr_01","Andrew of Brod",9,0.983975986222125,0.984120601067037,0.941056206855454
+"full_reference",1000,"Ortographia_bez_prikladu_upr_01","Jacobellus of Mies",4,1.0214756320627,1.02156400043497,1.00602318204591
+"full_reference",1000,"Ortographia_bez_prikladu_upr_01","Jan Hus",11,1.0138412661888,1.01849315915096,0.977119443387397
+"full_reference",1000,"Ortographia_bez_prikladu_upr_01","Nicholas of Dresden",35,1.03520576755729,1.03752255316263,0.989331227566154
+"full_reference",1000,"Ortographia_bez_prikladu_upr_01","Peter of Pulkau",6,1.04050602359899,1.04166021193728,1.0271252280197
+"full_reference",1000,"Ortographia_bez_prikladu_upr_02","Andrew of Brod",9,0.994462323204433,0.997031918643986,0.953040567509113
+"full_reference",1000,"Ortographia_bez_prikladu_upr_02","Jacobellus of Mies",4,1.0196022268211,1.01615769525767,1.00024891978358
+"full_reference",1000,"Ortographia_bez_prikladu_upr_02","Jan Hus",11,1.01855312099593,1.02371669065376,0.979547599836045
+"full_reference",1000,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden",35,1.03349779774498,1.03254652128163,0.975005413398686
+"full_reference",1000,"Ortographia_bez_prikladu_upr_02","Peter of Pulkau",6,1.02694916993807,1.03461563599331,0.985045455182006
+"full_reference",1500,"Ortographia_bez_prikladu_upr_01","Andrew of Brod",9,0.989667651435497,0.987018133465745,0.960184692719311
+"full_reference",1500,"Ortographia_bez_prikladu_upr_01","Jacobellus of Mies",4,1.01795060501441,1.01683865747791,1.01025472822541
+"full_reference",1500,"Ortographia_bez_prikladu_upr_01","Jan Hus",11,1.01738518482749,1.01416710158479,0.995699672654963
+"full_reference",1500,"Ortographia_bez_prikladu_upr_01","Nicholas of Dresden",35,1.03063833343909,1.0369163420077,0.988026085660006
+"full_reference",1500,"Ortographia_bez_prikladu_upr_01","Peter of Pulkau",6,1.03596844219365,1.03745050219508,1.01913085889097
+"full_reference",1500,"Ortographia_bez_prikladu_upr_02","Andrew of Brod",9,1.00716564587656,1.00496548232068,0.97618786041535
+"full_reference",1500,"Ortographia_bez_prikladu_upr_02","Jacobellus of Mies",4,1.01246386891329,1.01309064089403,0.995531679602524
+"full_reference",1500,"Ortographia_bez_prikladu_upr_02","Jan Hus",11,1.02056827629763,1.02079889925907,0.986232123209224
+"full_reference",1500,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden",35,1.02944963564049,1.02791887032943,0.989516276966714
+"full_reference",1500,"Ortographia_bez_prikladu_upr_02","Peter of Pulkau",6,1.02212540098505,1.02305140007595,0.98906171459549
+"full_reference",2000,"Ortographia_bez_prikladu_upr_01","Andrew of Brod",9,0.993988392634933,0.989985015303139,0.969358550444552
+"full_reference",2000,"Ortographia_bez_prikladu_upr_01","Jacobellus of Mies",4,1.00999315982475,1.01138086655801,0.995256353385137
+"full_reference",2000,"Ortographia_bez_prikladu_upr_01","Jan Hus",11,1.01632006926595,1.01592728752417,0.993838362637754
+"full_reference",2000,"Ortographia_bez_prikladu_upr_01","Nicholas of Dresden",35,1.02898618344126,1.03302027058998,0.993279102730703
+"full_reference",2000,"Ortographia_bez_prikladu_upr_01","Peter of Pulkau",6,1.03226172518229,1.03221326947563,1.0201557951454
+"full_reference",2000,"Ortographia_bez_prikladu_upr_02","Andrew of Brod",9,1.01017928880715,1.01223128560872,0.985318352990364
+"full_reference",2000,"Ortographia_bez_prikladu_upr_02","Jacobellus of Mies",4,1.01636020196385,1.01949594239026,0.995781167536839
+"full_reference",2000,"Ortographia_bez_prikladu_upr_02","Jan Hus",11,1.0189197298794,1.02027036227107,0.988200451433015
+"full_reference",2000,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden",35,1.02610137407712,1.02849610620504,0.982121596896607
+"full_reference",2000,"Ortographia_bez_prikladu_upr_02","Peter of Pulkau",6,1.02605965800601,1.02765488949181,0.997732701354013
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_01","Andrew of Brod",9,0.983535014022317,0.987815729858744,0.906327899403295
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_01","Jacobellus of Mies",4,1.02564548579414,1.01932902154568,1.01288291979624
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_01","Jan Hus",7,1.00131155435562,1.00245448833243,0.974877440182386
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_01","Nicholas of Dresden",35,1.04320504136276,1.04758078347682,0.95585509247941
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_01","Peter of Pulkau",6,1.04044684307423,1.04786952687382,1.01237890043085
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_02","Andrew of Brod",9,1.00599100075451,1.00454107693896,0.941657561829713
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_02","Jacobellus of Mies",4,1.02051706263524,1.01100169796839,0.99193837539925
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_02","Jan Hus",7,0.997785956474239,0.996055204245962,0.939004517354616
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden",35,1.03892259588318,1.0359962041338,0.912896721384222
+"exclude_de_sacramento",500,"Ortographia_bez_prikladu_upr_02","Peter of Pulkau",6,1.03288520022802,1.03527039213963,0.974074610140815
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_01","Andrew of Brod",9,0.985206460719511,0.988490028282049,0.937990894227578
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_01","Jacobellus of Mies",4,1.0248816755561,1.02644266805501,1.01075716174614
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_01","Jan Hus",7,1.00616728420407,1.00981548531203,0.987631791985868
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_01","Nicholas of Dresden",35,1.03832490732749,1.04142299101397,0.991818104313235
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_01","Peter of Pulkau",6,1.04071948545862,1.03983220639601,1.02839089251327
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_02","Andrew of Brod",9,0.999110398065965,0.999159909756782,0.959652352897742
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_02","Jacobellus of Mies",4,1.02416177469386,1.02205202091093,1.00427822645994
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_02","Jan Hus",7,1.01544324317032,1.02086552056084,0.988788073071219
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden",35,1.03604512137617,1.03863603224533,0.981565924601757
+"exclude_de_sacramento",1000,"Ortographia_bez_prikladu_upr_02","Peter of Pulkau",6,1.02633924001539,1.0334830819588,0.972935686546238
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_01","Andrew of Brod",9,0.995737690173271,0.991084202373577,0.96880455211037
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_01","Jacobellus of Mies",4,1.01762252049725,1.01857269199748,1.00362452633103
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_01","Jan Hus",7,1.008326546506,1.0105907459475,0.99222892508951
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_01","Nicholas of Dresden",35,1.03317685121251,1.03864839505215,0.994893756121499
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_01","Peter of Pulkau",6,1.03698404697219,1.03800342916793,1.02063454400172
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_02","Andrew of Brod",9,1.00846149884427,1.00680491511016,0.976818987571974
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_02","Jacobellus of Mies",4,1.01505082408398,1.01553560252901,0.998847209204357
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_02","Jan Hus",7,1.01789897005537,1.02127230762037,0.992921416890074
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden",35,1.03135327100424,1.03151081552755,0.989320435153843
+"exclude_de_sacramento",1500,"Ortographia_bez_prikladu_upr_02","Peter of Pulkau",6,1.02435619216273,1.02744184896659,0.989120292657886
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_01","Andrew of Brod",9,0.997541782895082,0.994791428366578,0.971638664452477
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_01","Jacobellus of Mies",4,1.01204582841399,1.01322512140821,0.998463524928621
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_01","Jan Hus",7,1.00971696949482,1.01336956804968,0.994172699149541
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_01","Nicholas of Dresden",35,1.0305459993046,1.03527677999311,0.997201028601189
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_01","Peter of Pulkau",6,1.03450957795506,1.03419711501757,1.02406983785392
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_02","Andrew of Brod",9,1.01311099338584,1.01555693214958,0.989013627567101
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_02","Jacobellus of Mies",4,1.0190855402314,1.02196682970798,0.999710305759946
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_02","Jan Hus",7,1.01719133005172,1.01764410086737,0.994785769028018
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_02","Nicholas of Dresden",35,1.0277182121745,1.03091010496608,0.9855829812407
+"exclude_de_sacramento",2000,"Ortographia_bez_prikladu_upr_02","Peter of Pulkau",6,1.02690699464741,1.02775300434064,1.00221544921444

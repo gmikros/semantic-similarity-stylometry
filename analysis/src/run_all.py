@@ -47,6 +47,8 @@ def main() -> None:
 
     py = [sys.executable]
     rscript = shutil.which("Rscript")
+    if not args.no_stylo and rscript is None:
+        parser.error("Rscript is required unless --no-stylo is explicitly supplied")
 
     for scn in args.scenarios:
         if not args.no_chunk and scn in config.SPLIT_SCENARIOS:
